@@ -65,5 +65,5 @@ FSD-Lab-7/
 │   ├── server.js
 │   ├── movies.json
 │   └── package.json
-│
+├── .gitignore
 └── README.md
