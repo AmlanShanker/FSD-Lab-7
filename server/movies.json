@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "Spider-Man: Brand New Day",
+    "genre": "Action",
+    "language": "English",
+    "price": 250,
+    "duration": "2h 15m"
+  },
+  {
+    "id": 2,
+    "title": "Dune: Messiah",
+    "genre": "Sci-Fi",
+    "language": "English",
+    "price": 240,
+    "duration": "2h 45m"
+  },
+  {
+    "id": 3,
+    "title": "Avengers: Doomsday",
+    "genre": "Action",
+    "language": "English",
+    "price": 230,
+    "duration": "2h 30m"
+  }
+]
