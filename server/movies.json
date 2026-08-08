@@ -22,5 +22,13 @@
     "language": "English",
     "price": 230,
     "duration": "2h 30m"
+  },
+  {
+    "id": 4,
+    "title": "Spider-Man: Beyond The Spider-Verse",
+    "genre": "Animation",
+    "language": "English",
+    "price": 250,
+    "duration": "2h 20m"
   }
 ]

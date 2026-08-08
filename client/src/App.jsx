@@ -43,10 +43,6 @@ function App() {
     });
   };
 
-  // ==========================================
-  // CREATE / UPDATE
-  // ==========================================
-
   const handleSubmit = async (e) => {
     e.preventDefault();
 
