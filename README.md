@@ -57,7 +57,7 @@ FSD-Lab-7/
 │   │   ├── App.css
 │   │   └── main.jsx
 │   │
-│   ├── .env
+│   │ 
 │   ├── package.json
 │   └── vite.config.js
 │
